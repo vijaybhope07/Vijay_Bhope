@@ -112,7 +112,14 @@ const HeroSection = () => {
           transition={{ delay: 1.1 }}
           className="flex flex-col sm:flex-row gap-4 justify-center"
         >
-          <a href="#projects" className="gradient-btn-primary">View Projects</a>
+          <a 
+            href="/Vijay Bhope Resume.pdf" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="gradient-btn-primary"
+          >
+            View Resume
+          </a>
           <a href="#contact" className="gradient-btn-outline">Contact Me</a>
         </motion.div>
 

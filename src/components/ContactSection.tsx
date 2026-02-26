@@ -15,7 +15,7 @@ const ContactSection = () => {
   const [submitted, setSubmitted] = useState(false);
 
   return (
-    <section id="contact" className="py-24 px-4">
+    <section id="contact" className="py-12 px-4">
       <div className="max-w-4xl mx-auto" ref={ref}>
         <motion.h2
           initial={{ opacity: 0, y: 20 }}

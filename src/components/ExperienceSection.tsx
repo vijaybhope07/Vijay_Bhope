@@ -19,7 +19,7 @@ const ExperienceSection = () => {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="experience" className="py-24 px-4">
+    <section id="experience" className="py-12 px-4">
       <div className="max-w-4xl mx-auto" ref={ref}>
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
