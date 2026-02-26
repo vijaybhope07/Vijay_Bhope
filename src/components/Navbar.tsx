@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, FileText } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { ThemeToggle } from "./ThemeToggle";
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -34,16 +35,19 @@ const Navbar = () => {
         </a>
 
         {/* Desktop */}
-        <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
-            >
-              {l.label}
-            </a>
-          ))}
+        <div className="hidden md:flex items-center gap-4">
+          <div className="flex items-center gap-8">
+            {navLinks.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
+              >
+                {l.label}
+              </a>
+            ))}
+          </div>
+          <ThemeToggle />
           <a
             href="/Vijay Bhope Resume.pdf"
             target="_blank"
@@ -84,16 +88,19 @@ const Navbar = () => {
                   {l.label}
                 </a>
               ))}
-              <a
-                href="/Vijay Bhope Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setMobileOpen(false)}
-                className="flex items-center gap-2 text-sm px-4 py-2 rounded-lg bg-gradient-to-r from-neon-purple to-neon-cyan text-white hover:opacity-90 transition-opacity w-fit"
-              >
-                <FileText size={16} />
-                Resume
-              </a>
+              <div className="flex items-center gap-3 pt-2">
+                <ThemeToggle />
+                <a
+                  href="/Vijay Bhope Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex items-center gap-2 text-sm px-4 py-2 rounded-lg bg-gradient-to-r from-neon-purple to-neon-cyan text-white hover:opacity-90 transition-opacity w-fit"
+                >
+                  <FileText size={16} />
+                  Resume
+                </a>
+              </div>
             </div>
           </motion.div>
         )}
